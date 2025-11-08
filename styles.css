@@ -92,7 +92,7 @@ body {
 }
 
 .type-card p {
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: #5f4c2b;
 }
 
@@ -109,7 +109,7 @@ body {
 canvas {
   display: block;
   margin: 0 auto;
-  max-width: 400px;
-  width: 500px;
+  width: 100%;
   aspect-ratio: 1 / 1;
 }
+
