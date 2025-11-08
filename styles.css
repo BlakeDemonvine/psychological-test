@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 手機優化與整體風格 */
+body {
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  background-color: #fff7eb;
+  margin: 0;
+  padding: 0;
+  color: #4b3d2a;
+  text-align: center;
+}
+
+.header {
+  background-color: #ffde9e;
+  padding: 1.5rem;
+  border-bottom: 3px dashed #f4b860;
+  border-radius: 0 0 30px 30px;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #b76b00;
+}
+
+.header p {
+  font-size: 1rem;
+  margin-top: 0.2rem;
+}
+
+.container {
+  padding: 1.5rem;
+}
+
+.intro p {
+  font-size: 1rem;
+  color: #6b5735;
+  margin-bottom: 1rem;
+}
+
+.quiz-card {
+  background: #ffe8bb;
+  border-radius: 20px;
+  padding: 2rem 1rem;
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.start-btn {
+  background-color: #ffb84c;
+  color: white;
+  border: none;
+  font-size: 1.1rem;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background-color: #ff9d1b;
+}
+
+.types-preview {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.type-card {
+  background: white;
+  border-radius: 20px;
+  padding: 1rem;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.type-card img {
+  width: 60px;
+  margin-bottom: 0.5rem;
+}
+
+.type-card h3 {
+  color: #d48a00;
+  margin: 0.3rem 0;
+}
+
+.type-card p {
+  font-size: 0.9rem;
+  color: #5f4c2b;
+}
+
+.footer {
+  background: #ffde9e;
+  padding: 0.8rem;
+  font-size: 0.8rem;
+  border-top: 2px dashed #f4b860;
+  border-radius: 30px 30px 0 0;
+  color: #7b5a2e;
+}
+
+/* 最簡單：把 canvas 當 block 元素並用 margin 自動置中 */
+canvas {
+  display: block;
+  margin: 0 auto;
+  max-width: 400px;
+  width: 500px;
+  aspect-ratio: 1 / 1;
+}
